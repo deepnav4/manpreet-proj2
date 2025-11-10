@@ -1,3 +1,45 @@
+// Hamburger Menu & Sidebar
+function openSidebar() {
+    const mobileSidebar = document.getElementById('mobileSidebar');
+    const sidebarOverlay = document.getElementById('sidebarOverlay');
+    const hamburgerMenu = document.getElementById('hamburgerMenu');
+    
+    if (mobileSidebar) mobileSidebar.classList.add('active');
+    if (sidebarOverlay) sidebarOverlay.classList.add('active');
+    if (hamburgerMenu) hamburgerMenu.classList.add('active');
+    document.body.style.overflow = 'hidden';
+}
+
+function closeSidebar() {
+    const mobileSidebar = document.getElementById('mobileSidebar');
+    const sidebarOverlay = document.getElementById('sidebarOverlay');
+    const hamburgerMenu = document.getElementById('hamburgerMenu');
+    
+    if (mobileSidebar) mobileSidebar.classList.remove('active');
+    if (sidebarOverlay) sidebarOverlay.classList.remove('active');
+    if (hamburgerMenu) hamburgerMenu.classList.remove('active');
+    document.body.style.overflow = '';
+}
+
+// Add event listeners when DOM is loaded
+document.addEventListener('DOMContentLoaded', function() {
+    const hamburgerMenu = document.getElementById('hamburgerMenu');
+    const sidebarClose = document.getElementById('sidebarClose');
+    const sidebarOverlay = document.getElementById('sidebarOverlay');
+    
+    if (hamburgerMenu) {
+        hamburgerMenu.addEventListener('click', openSidebar);
+    }
+    
+    if (sidebarClose) {
+        sidebarClose.addEventListener('click', closeSidebar);
+    }
+    
+    if (sidebarOverlay) {
+        sidebarOverlay.addEventListener('click', closeSidebar);
+    }
+});
+
 // Carousel functionality
 let currentSlide = 0;
 const indicators = document.querySelectorAll('.indicator');

@@ -12,6 +12,13 @@
 <body>
     <!-- Header/Navigation -->
     <header class="header">
+        <!-- Hamburger Menu Icon -->
+        <div class="hamburger-menu" id="hamburgerMenu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        
         <div class="logo">
             <a href="index.html">
                 <img src="https://www.figma.com/api/mcp/asset/41203ba4-9d85-4820-9fae-4d7adb3f77a9" alt="Western Refrigeration Logo">
@@ -20,7 +27,77 @@
         <nav class="navigation">
             <a href="index.html" class="nav-link">Home</a>
             <a href="about.html" class="nav-link active">About</a>
-            <a href="products.html" class="nav-link">Products</a>
+            <a href="products.html" class="nav-link products-trigger">
+                Products
+                <!-- Product Popup Dropdown -->
+                <div class="product-popup">
+                    <div class="popup-grid">
+                        <div class="popup-item">
+                            <div class="popup-image">
+                                <img src="https://www.figma.com/api/mcp/asset/a8ba9fe0-b6b2-448d-bcb8-51d22dccb27d" alt="Visi Cooler">
+                            </div>
+                            <div class="popup-title">Visi Cooler</div>
+                            <div class="popup-capacity">Capacity: 30 Liters – 1500 Liters</div>
+                        </div>
+                        <div class="popup-item">
+                            <div class="popup-image">
+                                <img src="https://www.figma.com/api/mcp/asset/a8ba9fe0-b6b2-448d-bcb8-51d22dccb27d" alt="Visi Cooler">
+                            </div>
+                            <div class="popup-title">Visi Cooler</div>
+                            <div class="popup-capacity">Capacity: 30 Liters – 1500 Liters</div>
+                        </div>
+                        <div class="popup-item">
+                            <div class="popup-image">
+                                <img src="https://www.figma.com/api/mcp/asset/a8ba9fe0-b6b2-448d-bcb8-51d22dccb27d" alt="Visi Cooler">
+                            </div>
+                            <div class="popup-title">Visi Cooler</div>
+                            <div class="popup-capacity">Capacity: 30 Liters – 1500 Liters</div>
+                        </div>
+                        <div class="popup-item">
+                            <div class="popup-image">
+                                <img src="https://www.figma.com/api/mcp/asset/a8ba9fe0-b6b2-448d-bcb8-51d22dccb27d" alt="Visi Cooler">
+                            </div>
+                            <div class="popup-title">Visi Cooler</div>
+                            <div class="popup-capacity">Capacity: 30 Liters – 1500 Liters</div>
+                        </div>
+                        <div class="popup-item">
+                            <div class="popup-image">
+                                <img src="https://www.figma.com/api/mcp/asset/a8ba9fe0-b6b2-448d-bcb8-51d22dccb27d" alt="Visi Cooler">
+                            </div>
+                            <div class="popup-title">Visi Cooler</div>
+                            <div class="popup-capacity">Capacity: 30 Liters – 1500 Liters</div>
+                        </div>
+                        <div class="popup-item">
+                            <div class="popup-image">
+                                <img src="https://www.figma.com/api/mcp/asset/a8ba9fe0-b6b2-448d-bcb8-51d22dccb27d" alt="Visi Cooler">
+                            </div>
+                            <div class="popup-title">Visi Cooler</div>
+                            <div class="popup-capacity">Capacity: 30 Liters – 1500 Liters</div>
+                        </div>
+                        <div class="popup-item">
+                            <div class="popup-image">
+                                <img src="https://www.figma.com/api/mcp/asset/a8ba9fe0-b6b2-448d-bcb8-51d22dccb27d" alt="Visi Cooler">
+                            </div>
+                            <div class="popup-title">Visi Cooler</div>
+                            <div class="popup-capacity">Capacity: 30 Liters – 1500 Liters</div>
+                        </div>
+                        <div class="popup-item">
+                            <div class="popup-image">
+                                <img src="https://www.figma.com/api/mcp/asset/a8ba9fe0-b6b2-448d-bcb8-51d22dccb27d" alt="Visi Cooler">
+                            </div>
+                            <div class="popup-title">Visi Cooler</div>
+                            <div class="popup-capacity">Capacity: 30 Liters – 1500 Liters</div>
+                        </div>
+                        <div class="popup-item">
+                            <div class="popup-image">
+                                <img src="https://www.figma.com/api/mcp/asset/a8ba9fe0-b6b2-448d-bcb8-51d22dccb27d" alt="Visi Cooler">
+                            </div>
+                            <div class="popup-title">Visi Cooler</div>
+                            <div class="popup-capacity">Capacity: 30 Liters – 1500 Liters</div>
+                        </div>
+                    </div>
+                </div>
+            </a>
             <a href="contact.html" class="nav-link">Industries</a>
             <a href="contact.html" class="nav-link">Content Us</a>
         </nav>
@@ -36,6 +113,50 @@
             </div>
         </div>
     </header>
+
+    <!-- Mobile Sidebar -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <div class="mobile-sidebar" id="mobileSidebar">
+        <div class="sidebar-close" id="sidebarClose">
+            <img src="https://www.figma.com/api/mcp/asset/fbea8e34-4e24-41ab-ad85-beea02e1579f" alt="Close">
+        </div>
+        
+        <div class="sidebar-menu">
+            <a href="#" class="sidebar-item">Research & Development</a>
+            <a href="#" class="sidebar-item">Factories</a>
+            <a href="#" class="sidebar-item">Sustainability</a>
+            <a href="#" class="sidebar-item">Blog</a>
+            <a href="#" class="sidebar-item">Career</a>
+        </div>
+        
+        <div class="sidebar-address">
+            <div class="sidebar-label">Address</div>
+            <p class="sidebar-text">23, Udyog Vihar, Phase-IV, Gurgaon - 122016, Haryana INDIA</p>
+        </div>
+        
+        <div class="sidebar-contact">
+            <div class="sidebar-label">Contact</div>
+            <div class="sidebar-contact-item">
+                <img src="https://www.figma.com/api/mcp/asset/95a4c3e1-c3c6-469e-b19a-b02c9ffccbac" alt="Email">
+                <span>enquiry@westerngroup.com</span>
+            </div>
+            <div class="sidebar-contact-item">
+                <img src="https://www.figma.com/api/mcp/asset/52e8e798-3f67-4d86-93b3-99c2d7aea5c5" alt="Phone">
+                <span>+91 987654321</span>
+            </div>
+        </div>
+        
+        <div class="sidebar-social">
+            <img src="https://www.figma.com/api/mcp/asset/7dfa7d38-f5ee-4d56-af69-b2e0c41e51ae" alt="Instagram">
+            <img src="https://www.figma.com/api/mcp/asset/4b78c56a-6cc1-4090-9fb9-0fb23f41ed89" alt="Facebook">
+            <img src="https://www.figma.com/api/mcp/asset/d3c3c82b-04b0-49ed-8606-42a0e3d77df8" alt="LinkedIn">
+            <img src="https://www.figma.com/api/mcp/asset/05cded24-52ef-4dba-9adb-c2a13f4e74c4" alt="YouTube">
+        </div>
+        
+        <div class="sidebar-copyright">
+            Copyright © 2024 western refrigeration Pvt. Ltd.
+        </div>
+    </div>
 
     <!-- Breadcrumb -->
     <section class="breadcrumb">
